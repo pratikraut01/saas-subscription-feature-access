@@ -1,0 +1,20 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: saas-subscription-feature-access
+  datasource:
+    url: jdbc:h2:mem:saas;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+app:
+  webhook-secret: demo-billing-secret-change-me
+  grace-period-days: 7
+  trial-days: 14
